@@ -35,7 +35,7 @@
 
 [Melee-PS3](https://github.com/Mayo1970/melee-ps3) - Super Smash Bros Melee port for the Playstation 3
 
-Sonic Robo Blast 2 Kart - Coming soon! (Sonic Robo Blast 2 Kart port for the Playstation 3)
+[Sonic Robo Blast 2 Kart](https://github.com/Mayo1970/srb2k-ps3) - Sonic Robo Blast 2 Kart port for the Playstation 3
 
 ## Misc
 
@@ -43,6 +43,6 @@ Sonic Robo Blast 2 Kart - Coming soon! (Sonic Robo Blast 2 Kart port for the Pla
 
 [Wiipout](https://github.com/Mayo1970/Wiipout) - Wipeout port for the Nintendo Wii
 
-Wiipout3 - Coming soon! (Wipeout 3 Special port for the Nintendo Wii)
+[Wiipout3](https://github.com/Mayo1970/Wiipout3-Wii) - Wipeout 3 Special port for the Nintendo Wii
 
 [Unreal Tournament Wii](https://github.com/Mayo1970/UT99Wii) - Unreal Tournament v400 port for the Nintendo Wii
