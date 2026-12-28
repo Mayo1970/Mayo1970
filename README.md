@@ -35,6 +35,8 @@
 
 [Melee-PS3](https://github.com/Mayo1970/melee-ps3) - Super Smash Bros Melee port for the Playstation 3
 
+[Pokémon Colosseum](https://github.com/Mayo1970/Colosseum-PS3) - Pokémon Colosseum port for the Playstation 3
+
 [Sonic Robo Blast 2 Kart](https://github.com/Mayo1970/srb2k-ps3) - Sonic Robo Blast 2 Kart port for the Playstation 3
 
 ## Misc
